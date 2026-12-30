@@ -15,40 +15,18 @@
     {"name": "Depth", "as": "D", "default": 0.61, "min": 0.5, "max": 0.75, "unit": "m"},
     {"name": "Height", "as": "H", "default": 1.829, "min": 1.5, "max": 2.2, "unit": "m"},
     {"name": "Doors", "as": "B", "default": 2, "min": 0, "max": 2, "about": "0 is an open front. One door is hinged on the left"},
-    {"name": "Left door open", "as": "Q1", "default": 0.0, "min": 0, "max": 4.712389, "unit": "rad", "about": "Folds back against the side"},
-    {
-      "name": "Right door open",
-      "as": "Q2",
-      "default": 0.0,
-      "min": 0,
-      "max": 4.712389,
-      "unit": "rad",
-      "about": "Folds back against the side"
-    },
-    {"name": "Door handles", "as": "G", "default": 0, "min": 0, "max": 1, "about": "0 has wire pulls, 1 has wooden knobs"},
+    {"name": "Left door open", "as": "Q1", "default": 0.0, "min": 0, "max": 4.712389, "unit": "rad", "about": "Folds back against the side", "motion": true},
+    {"name": "Right door open", "as": "Q2", "default": 0.0, "min": 0, "max": 4.712389, "unit": "rad", "about": "Folds back against the side", "motion": true},
+    {"name": "Door handles", "as": "G", "default": 0, "min": 0, "max": 1, "choices": [{"value": 0, "name": "Wire pulls"}, {"value": 1, "name": "Wooden knobs"}]},
     {"name": "Drawers", "as": "N", "default": 2, "min": 0, "max": 3, "about": "Under the doors"},
-    {"name": "Drawer 1 open", "as": "O1", "default": 0.0, "min": 0, "max": 0.7, "unit": "m", "about": "Counted from the top"},
-    {"name": "Drawer 2 open", "as": "O2", "default": 0.0, "min": 0, "max": 0.7, "unit": "m", "about": "Counted from the top"},
-    {"name": "Drawer 3 open", "as": "O3", "default": 0.0, "min": 0, "max": 0.7, "unit": "m", "about": "Counted from the top"},
-    {
-      "name": "Drawer fronts",
-      "as": "F",
-      "default": 0,
-      "min": 0,
-      "max": 4,
-      "about": "0 has a finger groove along the whole top edge, 1 has grooves top and bottom that stop short of the ends, 2 has a scoop, 3 has wire pulls and 4 has wooden knobs"
-    },
-    {
-      "name": "Slides",
-      "as": "S",
-      "default": 0,
-      "min": 0,
-      "max": 1,
-      "about": "0 has ball bearings and opens all the way, 1 has rollers and opens most of the way"
-    },
-    {"name": "Hat shelf", "as": "K", "default": 1, "min": 0, "max": 1, "about": "Above the clothes rod"},
-    {"name": "Towel hooks", "as": "J", "default": 1, "min": 0, "max": 1, "about": "Inside the left door"},
-    {"name": "Wood colour", "as": "C", "default": 0, "min": 0, "max": 2, "about": "0 light, 1 honey, 2 brown"},
+    {"name": "Drawer 1 open", "as": "O1", "default": 0.0, "min": 0, "max": 0.7, "unit": "m", "about": "Counted from the top", "motion": true},
+    {"name": "Drawer 2 open", "as": "O2", "default": 0.0, "min": 0, "max": 0.7, "unit": "m", "about": "Counted from the top", "motion": true},
+    {"name": "Drawer 3 open", "as": "O3", "default": 0.0, "min": 0, "max": 0.7, "unit": "m", "about": "Counted from the top", "motion": true},
+    {"name": "Drawer fronts", "as": "F", "default": 0, "min": 0, "max": 4, "about": "A finger groove runs along the whole top edge. Short grooves are at the top and bottom, and stop before the ends", "choices": [{"value": 0, "name": "Finger groove"}, {"value": 1, "name": "Short grooves"}, {"value": 2, "name": "Scoop"}, {"value": 3, "name": "Wire pulls"}, {"value": 4, "name": "Wooden knobs"}]},
+    {"name": "Slides", "as": "S", "default": 0, "min": 0, "max": 1, "about": "Ball bearings open all the way, and rollers most of the way", "choices": [{"value": 0, "name": "Ball bearings"}, {"value": 1, "name": "Rollers"}]},
+    {"name": "Hat shelf", "as": "K", "default": 1, "min": 0, "max": 1, "about": "Above the clothes rod", "on_off": true},
+    {"name": "Towel hooks", "as": "J", "default": 1, "min": 0, "max": 1, "about": "Inside the left door", "on_off": true},
+    {"name": "Wood colour", "as": "C", "default": 0, "min": 0, "max": 2, "choices": [{"value": 0, "name": "Light"}, {"value": 1, "name": "Honey"}, {"value": 2, "name": "Brown"}]},
     {"name": "Wear", "as": "A", "default": 0.35, "min": 0, "max": 1, "unit": "share", "about": "Knocks and rubbed edges"}
   ],
   "worked_out": {
@@ -74,6 +52,20 @@
     "RZ": "=UZ-0.1 if K<1 else HZ-0.085",
     "PL": "=0.002-OX",
     "PR": "=OX-0.002"
+  },
+  "uses": {
+    "ball-slide": "github:StoryUniverseStudio/ball-slide",
+    "cabinet-hinge": "github:StoryUniverseStudio/cabinet-hinge",
+    "drawer": "github:StoryUniverseStudio/drawer",
+    "drawer-slide": "github:StoryUniverseStudio/drawer-slide",
+    "magnetic-catch": "github:StoryUniverseStudio/magnetic-catch",
+    "metal-bar": "github:StoryUniverseStudio/metal-bar",
+    "metal-fastener": "github:StoryUniverseStudio/metal-fastener",
+    "powder-coat": "github:StoryUniverseStudio/powder-coat",
+    "sawn-board": "github:StoryUniverseStudio/sawn-board",
+    "turned-part": "github:StoryUniverseStudio/turned-part",
+    "wood-oak-varnished": "github:StoryUniverseStudio/wood-oak-varnished",
+    "zinc-plated-steel": "github:StoryUniverseStudio/zinc-plated-steel"
   },
   "parts": {
     "Sawn board": "sawn-board/Sawn board",

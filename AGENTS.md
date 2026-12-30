@@ -16,7 +16,7 @@ An assembly of separate objects that follow one control object. The pieces come 
 
 - **Origin:** the **Dorm wardrobe** empty is under the middle of the wardrobe, at floor level. The front faces -Y.
 - **Collections:** `Dorm wardrobe`. Ready-made versions are named after themselves, such as `Dorm wardrobe open`. The empty inside is always `Dorm wardrobe`.
-- **Doors turn** with `Dorm wardrobe, left door pivot` and `Dorm wardrobe, right door pivot`, also in ready-made versions. Opening is minus Z on the left and plus Z on the right.
+- **Doors turn** with `Dorm wardrobe, left door pivot` and `Dorm wardrobe, right door pivot`, also in ready-made versions. Opening is minus Z on the left and plus Z on the right. In ready-made versions, their `motion` property gives the limits.
 - **Pieces:** `Dorm wardrobe, <part>`, such as `Dorm wardrobe, left door`, `Dorm wardrobe, drawer 1` and `Dorm wardrobe, clothes rod`.
 
 ## Known traps

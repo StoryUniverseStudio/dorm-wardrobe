@@ -1,10 +1,10 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.4.0/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.6.0/asset.schema.json",
   "schema": 1,
   "name": "dorm-wardrobe",
   "title": "Dorm wardrobe",
   "description": "An adjustable university dorm wardrobe for Blender, in oak, with doors that fold right back, drawers that open, a hat shelf and a clothes rod.",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "type": "assembly",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/dorm-wardrobe",
@@ -27,7 +27,7 @@
       "StoryUniverseStudio/zinc-plated-steel": "1.0.0"
     },
     "build": {
-      "StoryUniverseStudio/asset-format": "1.4.0",
+      "StoryUniverseStudio/asset-format": "1.6.1",
       "StoryUniverseStudio/ball-slide": "1.0.0",
       "StoryUniverseStudio/cabinet-hinge": "1.0.0",
       "StoryUniverseStudio/drawer": "1.1.0",
@@ -93,7 +93,8 @@
             "default": 0,
             "min": 0,
             "max": 1,
-            "description": "0 has wire pulls, 1 has wooden knobs"
+            "choices": ["Wire pulls", "Wooden knobs"],
+            "description": "0 Wire pulls, 1 Wooden knobs"
           },
           {"name": "Drawers", "type": "integer", "default": 2, "min": 0, "max": 3, "description": "Under the doors"},
           {
@@ -129,7 +130,8 @@
             "default": 0,
             "min": 0,
             "max": 4,
-            "description": "0 has a finger groove along the whole top edge, 1 has grooves top and bottom that stop short of the ends, 2 has a scoop, 3 has wire pulls and 4 has wooden knobs"
+            "choices": ["Finger groove", "Short grooves", "Scoop", "Wire pulls", "Wooden knobs"],
+            "description": "A finger groove runs along the whole top edge. Short grooves are at the top and bottom, and stop before the ends. 0 Finger groove, 1 Short grooves, 2 Scoop, 3 Wire pulls, 4 Wooden knobs"
           },
           {
             "name": "Slides",
@@ -137,11 +139,36 @@
             "default": 0,
             "min": 0,
             "max": 1,
-            "description": "0 has ball bearings and opens all the way, 1 has rollers and opens most of the way"
+            "choices": ["Ball bearings", "Rollers"],
+            "description": "Ball bearings open all the way, and rollers most of the way. 0 Ball bearings, 1 Rollers"
           },
-          {"name": "Hat shelf", "type": "integer", "default": 1, "min": 0, "max": 1, "description": "Above the clothes rod"},
-          {"name": "Towel hooks", "type": "integer", "default": 1, "min": 0, "max": 1, "description": "Inside the left door"},
-          {"name": "Wood colour", "type": "integer", "default": 0, "min": 0, "max": 2, "description": "0 light, 1 honey, 2 brown"},
+          {
+            "name": "Hat shelf",
+            "type": "integer",
+            "default": 1,
+            "min": 0,
+            "max": 1,
+            "choices": ["Off", "On"],
+            "description": "Above the clothes rod. 0 off, 1 on"
+          },
+          {
+            "name": "Towel hooks",
+            "type": "integer",
+            "default": 1,
+            "min": 0,
+            "max": 1,
+            "choices": ["Off", "On"],
+            "description": "Inside the left door. 0 off, 1 on"
+          },
+          {
+            "name": "Wood colour",
+            "type": "integer",
+            "default": 0,
+            "min": 0,
+            "max": 2,
+            "choices": ["Light", "Honey", "Brown"],
+            "description": "0 Light, 1 Honey, 2 Brown"
+          },
           {
             "name": "Wear",
             "type": "number",

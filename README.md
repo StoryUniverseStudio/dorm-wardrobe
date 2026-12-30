@@ -39,14 +39,14 @@ Open `Dorm wardrobe.blend`, select the **Dorm wardrobe** empty and change its cu
 | Width, Depth, Height | The size | 0.50 to 1.22 m, 0.50 to 0.75 m, 1.50 to 2.20 m |
 | Doors | One is hinged on the left. 0 is an open front | 0 to 2 |
 | Left door open, Right door open | How far each one is open | 0 to 270° |
-| Door handles | 0 wire pulls, 1 wooden knobs | 0 or 1 |
+| Door handles | What the doors are pulled open with | 0 wire pulls, 1 wooden knobs |
 | Drawers | Under the doors | 0 to 3 |
 | Drawer 1 open to Drawer 3 open | How far each one is out, counted from the top | 0 to 0.70 m |
-| Drawer fronts | 0 sloped top edge, 1 grooves, 2 scoops, 3 wire pulls, 4 wooden knobs | 0 to 4 |
-| Slides | 0 has ball bearings, 1 has rollers | 0 or 1 |
-| Hat shelf | Above the clothes rod | 0 or 1 |
-| Towel hooks | Inside the left door | 0 or 1 |
-| Wood colour | Light, honey or brown | 0 to 2 |
+| Drawer fronts | How the drawers are pulled open | 0 finger groove, 1 short grooves, 2 scoop, 3 wire pulls, 4 wooden knobs |
+| Slides | Ball bearings open all the way, and rollers most of the way | 0 ball bearings, 1 rollers |
+| Hat shelf | Above the clothes rod | 0 off, 1 on |
+| Towel hooks | Inside the left door | 0 off, 1 on |
+| Wood colour | The stain on the oak | 0 light, 1 honey, 2 brown |
 | Wear | Knocks and rubbed edges | 0 to 1 |
 
 - **Doors stop a few degrees before 270°,** when the handle touches the side.
@@ -122,6 +122,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **2.1.0:** the recipe says where each part comes from. The tooltip of a setting with a fixed set of choices now lists them. Ready-made versions built from it record how far each moving part can go. It looks and works the same as before
 - **2.0.0:** now built from a recipe, `Dorm wardrobe.json`, instead of its own scripts. The ready-made files are no longer stored here, because the recipe can build them. The adjustable wardrobe looks and works the same. The old files and scripts are in version 1.1.0
 - **1.1.0:** links to its parts instead of holding copies, so it needs their folders beside it too. Settings can now be changed where it is linked into another file. New **Shown** setting, which hides everything. It looks the same as before
 - **1.0.0:** first version
