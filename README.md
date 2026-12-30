@@ -9,7 +9,7 @@ An adjustable university dorm wardrobe for Blender, in oak, with doors that fold
 - **Adjustable:** size, two doors, one or none, up to three drawers, handles and wood colour
 - **Fitted inside:** a hat shelf, a clothes rod, towel hooks and magnetic catches
 - **Every piece is separate:** doors, hinges, drawers, slides, shelf, rod, hooks, handles, sides, rails, back and feet
-- **Three detail levels:** for 4K close-ups, normal shots and backgrounds
+- **Three detail levels:** for 4K close-ups, normal shots and backgrounds, built when you need them
 - **CC0:** free for anything, with no credit needed
 
 ## Quick start
@@ -22,17 +22,9 @@ git clone https://github.com/StoryUniverseStudio/dorm-wardrobe
 python3 asset-format/asset_tool.py fetch dorm-wardrobe
 ```
 
-Then append the collection with the wardrobe's name from the file you need. Each wardrobe has Hero, Standard and Background files, such as `Dorm wardrobe open - Standard.blend`.
+Then link or append the **Dorm wardrobe** collection from `Dorm wardrobe.blend`. It has no scripts inside.
 
-| Wardrobe | What's different | Faces: Hero, Standard, Background |
-|---|---|---|
-| Dorm wardrobe | Two doors over two drawers, closed | 1,089,000, 95,000, 2,300 |
-| Dorm wardrobe open | One door folded back, one part-way, and a drawer out | 1,089,000, 95,000, 2,300 |
-| Dorm wardrobe one door | 61 cm (24 in) wide, one drawer with grooves | 666,000, 54,000, 1,500 |
-| Dorm wardrobe no drawers | Brown oak, wooden knobs | 718,000, 45,000, 1,300 |
-| Dorm wardrobe open front | No doors, honey oak, wire pulls | 931,000, 80,000, 1,800 |
-
-Apart from the narrow one, they're 91 cm wide. All are 61 cm deep and 183 cm high (36 × 24 × 72 in), with ball-bearing slides. Move or turn one with its **Dorm wardrobe** empty, which is at floor level. Made and tested in Blender 5.3. Older versions haven't been tested.
+It's 91 cm wide, 61 cm deep and 183 cm high (36 × 24 × 72 in). Move or turn it with the **Dorm wardrobe** empty, which is at floor level. Made and tested in Blender 5.3. Older versions haven't been tested.
 
 ![The one-door, no-drawer and open-front wardrobes](images/kinds.jpg)
 
@@ -86,11 +78,28 @@ It's a common type of American university wardrobe. The size and the way it's bu
 
 ## Rebuilding it
 
-`python3 asset-format/asset_tool.py fetch dorm-wardrobe --build` gets everything needed. Then, from this folder, run:
+You only need this if you change the design. The wardrobe is described in one file, `Dorm wardrobe.json`, which lists its settings, its parts and where each piece goes. There are no scripts here. The shared compiler in [asset-format](https://github.com/StoryUniverseStudio/asset-format) builds the Blender files from it:
 
 ```
-blender -b --factory-startup --python-exit-code 1 -P source/build.py
+python3 asset-format/asset_tool.py fetch dorm-wardrobe --build
+blender -b --factory-startup --python-exit-code 1 -P asset-format/compile.py -- "dorm-wardrobe/Dorm wardrobe.json" --make adjustable
 ```
+
+## Ready-made versions
+
+These are plain meshes that can't be adjusted, for finished scenes. They aren't stored here. Build one with `--make`, such as `--make "Dorm wardrobe open:Standard"`, or leave out `--make` to build everything.
+
+| Wardrobe | What's different | Faces: Hero, Standard, Background |
+|---|---|---|
+| Dorm wardrobe | Two doors over two drawers, closed | 1,089,000, 95,000, 2,300 |
+| Dorm wardrobe open | One door folded back, one part-way, and a drawer out | 1,089,000, 95,000, 2,300 |
+| Dorm wardrobe one door | 61 cm (24 in) wide, one drawer with grooves | 666,000, 54,000, 1,500 |
+| Dorm wardrobe no drawers | Brown oak, wooden knobs | 718,000, 45,000, 1,300 |
+| Dorm wardrobe open front | No doors, honey oak, wire pulls | 931,000, 80,000, 1,800 |
+
+They all have ball-bearing slides, and only the one-door version differs in size.
+
+How recipes work is explained in [RECIPES.md](https://github.com/StoryUniverseStudio/asset-format/blob/v1.4.0/RECIPES.md).
 
 Notes for AI agents are in [AGENTS.md](AGENTS.md). The version and other details are in [asset.json](asset.json), in a [format](https://github.com/StoryUniverseStudio/asset-format) that programs can read.
 
@@ -104,7 +113,7 @@ None. Nothing here uses any image files.
 
 This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https://www.anthropic.com/) (model ID `claude-opus-5-6`) in [Claude Code](https://claude.com/claude-code).
 
-- **What the AI did:** wrote the Blender Python scripts that generate the models and materials, rendered the previews and wrote this readme.
+- **What the AI did:** wrote the recipe, the parts and the program that builds it, rendered the previews and wrote this readme.
 - **What a person did:** directed the work, set the quality target and reviewed the results.
 
 ## Licence
@@ -113,5 +122,6 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **2.0.0:** now built from a recipe, `Dorm wardrobe.json`, instead of its own scripts. The ready-made files are no longer stored here, because the recipe can build them. The adjustable wardrobe looks and works the same. The old files and scripts are in version 1.1.0
 - **1.1.0:** links to its parts instead of holding copies, so it needs their folders beside it too. Settings can now be changed where it is linked into another file. New **Shown** setting, which hides everything. It looks the same as before
 - **1.0.0:** first version

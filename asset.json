@@ -1,10 +1,10 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.3.0/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.4.0/asset.schema.json",
   "schema": 1,
   "name": "dorm-wardrobe",
   "title": "Dorm wardrobe",
   "description": "An adjustable university dorm wardrobe for Blender, in oak, with doors that fold right back, drawers that open, a hat shelf and a clothes rod.",
-  "version": "1.1.0",
+  "version": "2.0.0",
   "type": "assembly",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/dorm-wardrobe",
@@ -27,6 +27,7 @@
       "StoryUniverseStudio/zinc-plated-steel": "1.0.0"
     },
     "build": {
+      "StoryUniverseStudio/asset-format": "1.4.0",
       "StoryUniverseStudio/ball-slide": "1.0.0",
       "StoryUniverseStudio/cabinet-hinge": "1.0.0",
       "StoryUniverseStudio/drawer": "1.1.0",
@@ -41,6 +42,7 @@
       "StoryUniverseStudio/zinc-plated-steel": "1.0.0"
     }
   },
+  "recipes": ["Dorm wardrobe.json"],
   "interface": {
     "offers": [
       {
@@ -151,75 +153,6 @@
           },
           {"name": "Shown", "type": "integer", "default": 1, "min": 0, "max": 1, "description": "0 hides all of it"}
         ]
-      }
-    ],
-    "ready_made": [
-      {"file": "Dorm wardrobe - Hero.blend", "level": "Hero", "items": [{"name": "Dorm wardrobe", "size": [0.914, 0.632, 1.829]}]},
-      {"file": "Dorm wardrobe - Standard.blend", "level": "Standard", "items": [{"name": "Dorm wardrobe", "size": [0.914, 0.6319, 1.829]}]},
-      {
-        "file": "Dorm wardrobe open - Hero.blend",
-        "level": "Hero",
-        "items": [{"name": "Dorm wardrobe open", "size": [1.1051, 1.036, 1.829]}]
-      },
-      {
-        "file": "Dorm wardrobe - Background.blend",
-        "level": "Background",
-        "items": [{"name": "Dorm wardrobe", "size": [0.914, 0.6319, 1.829]}]
-      },
-      {
-        "file": "Dorm wardrobe one door - Hero.blend",
-        "level": "Hero",
-        "items": [{"name": "Dorm wardrobe one door", "size": [0.61, 0.632, 1.829]}]
-      },
-      {
-        "file": "Dorm wardrobe open - Standard.blend",
-        "level": "Standard",
-        "items": [{"name": "Dorm wardrobe open", "size": [1.1051, 1.0359, 1.829]}]
-      },
-      {
-        "file": "Dorm wardrobe no drawers - Hero.blend",
-        "level": "Hero",
-        "items": [{"name": "Dorm wardrobe no drawers", "size": [0.914, 0.6246, 1.829]}]
-      },
-      {
-        "file": "Dorm wardrobe open - Background.blend",
-        "level": "Background",
-        "items": [{"name": "Dorm wardrobe open", "size": [1.1055, 1.0366, 1.829]}]
-      },
-      {
-        "file": "Dorm wardrobe open front - Hero.blend",
-        "level": "Hero",
-        "items": [{"name": "Dorm wardrobe open front", "size": [0.914, 0.632, 1.829]}]
-      },
-      {
-        "file": "Dorm wardrobe one door - Standard.blend",
-        "level": "Standard",
-        "items": [{"name": "Dorm wardrobe one door", "size": [0.61, 0.6319, 1.829]}]
-      },
-      {
-        "file": "Dorm wardrobe no drawers - Standard.blend",
-        "level": "Standard",
-        "items": [{"name": "Dorm wardrobe no drawers", "size": [0.914, 0.6246, 1.829]}]
-      },
-      {
-        "file": "Dorm wardrobe one door - Background.blend",
-        "level": "Background",
-        "items": [{"name": "Dorm wardrobe one door", "size": [0.61, 0.6319, 1.829]}]
-      },
-      {
-        "file": "Dorm wardrobe open front - Standard.blend",
-        "level": "Standard",
-        "items": [{"name": "Dorm wardrobe open front", "size": [0.914, 0.6319, 1.829]}]
-      },
-      {
-        "file": "Dorm wardrobe no drawers - Background.blend",
-        "level": "Background",
-        "items": [{"name": "Dorm wardrobe no drawers", "size": [0.914, 0.6246, 1.829]}]
-      },
-      {
-        "file": "Dorm wardrobe open front - Background.blend",
-        "level": "Background",
-        "items": [{"name": "Dorm wardrobe open front", "size": [0.914, 0.6319, 1.829]}]
       }
     ]
   }
