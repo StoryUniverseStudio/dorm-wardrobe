@@ -1,31 +1,28 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.2.0/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.3.0/asset.schema.json",
   "schema": 1,
   "name": "dorm-wardrobe",
   "title": "Dorm wardrobe",
   "description": "An adjustable university dorm wardrobe for Blender, in oak, with doors that fold right back, drawers that open, a hat shelf and a clothes rod.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "type": "assembly",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/dorm-wardrobe",
-  "tags": [
-    "2000s",
-    "bedroom",
-    "closet",
-    "college",
-    "dorm",
-    "furniture",
-    "modern",
-    "oak",
-    "wardrobe"
-  ],
+  "tags": ["2000s", "bedroom", "closet", "college", "dorm", "furniture", "modern", "oak", "wardrobe"],
   "thumbnail": "images/thumbnail.jpg",
-  "blender": {
-    "tested": "5.3"
-  },
+  "blender": {"tested": "5.3"},
   "dependencies": {
     "open": {
-      "StoryUniverseStudio/powder-coat": "1.0.0",
+      "StoryUniverseStudio/ball-slide": "1.0.0",
+      "StoryUniverseStudio/cabinet-hinge": "1.0.0",
+      "StoryUniverseStudio/drawer": "1.1.0",
+      "StoryUniverseStudio/drawer-slide": "1.0.0",
+      "StoryUniverseStudio/magnetic-catch": "1.0.0",
+      "StoryUniverseStudio/metal-bar": "1.0.2",
+      "StoryUniverseStudio/metal-fastener": "1.0.3",
+      "StoryUniverseStudio/powder-coat": "1.1.0",
+      "StoryUniverseStudio/sawn-board": "1.0.0",
+      "StoryUniverseStudio/turned-part": "1.0.0",
       "StoryUniverseStudio/wood-oak-varnished": "1.0.0",
       "StoryUniverseStudio/zinc-plated-steel": "1.0.0"
     },
@@ -37,11 +34,193 @@
       "StoryUniverseStudio/magnetic-catch": "1.0.0",
       "StoryUniverseStudio/metal-bar": "1.0.2",
       "StoryUniverseStudio/metal-fastener": "1.0.3",
-      "StoryUniverseStudio/powder-coat": "1.0.0",
+      "StoryUniverseStudio/powder-coat": "1.1.0",
       "StoryUniverseStudio/sawn-board": "1.0.0",
       "StoryUniverseStudio/turned-part": "1.0.0",
       "StoryUniverseStudio/wood-oak-varnished": "1.0.0",
       "StoryUniverseStudio/zinc-plated-steel": "1.0.0"
     }
+  },
+  "interface": {
+    "offers": [
+      {
+        "name": "Dorm wardrobe",
+        "kind": "collection",
+        "file": "Dorm wardrobe.blend",
+        "settings": [
+          {
+            "name": "Width",
+            "type": "number",
+            "unit": "m",
+            "default": 0.914,
+            "min": 0.5,
+            "max": 1.22,
+            "description": "36 inches with two doors, or 24 with one"
+          },
+          {"name": "Depth", "type": "number", "unit": "m", "default": 0.61, "min": 0.5, "max": 0.75},
+          {"name": "Height", "type": "number", "unit": "m", "default": 1.829, "min": 1.5, "max": 2.2},
+          {
+            "name": "Doors",
+            "type": "integer",
+            "default": 2,
+            "min": 0,
+            "max": 2,
+            "description": "0 is an open front. One door is hinged on the left"
+          },
+          {
+            "name": "Left door open",
+            "type": "number",
+            "unit": "rad",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 4.71239,
+            "description": "Folds back against the side"
+          },
+          {
+            "name": "Right door open",
+            "type": "number",
+            "unit": "rad",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 4.71239,
+            "description": "Folds back against the side"
+          },
+          {
+            "name": "Door handles",
+            "type": "integer",
+            "default": 0,
+            "min": 0,
+            "max": 1,
+            "description": "0 has wire pulls, 1 has wooden knobs"
+          },
+          {"name": "Drawers", "type": "integer", "default": 2, "min": 0, "max": 3, "description": "Under the doors"},
+          {
+            "name": "Drawer 1 open",
+            "type": "number",
+            "unit": "m",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 0.7,
+            "description": "Counted from the top"
+          },
+          {
+            "name": "Drawer 2 open",
+            "type": "number",
+            "unit": "m",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 0.7,
+            "description": "Counted from the top"
+          },
+          {
+            "name": "Drawer 3 open",
+            "type": "number",
+            "unit": "m",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 0.7,
+            "description": "Counted from the top"
+          },
+          {
+            "name": "Drawer fronts",
+            "type": "integer",
+            "default": 0,
+            "min": 0,
+            "max": 4,
+            "description": "0 has a finger groove along the whole top edge, 1 has grooves top and bottom that stop short of the ends, 2 has a scoop, 3 has wire pulls and 4 has wooden knobs"
+          },
+          {
+            "name": "Slides",
+            "type": "integer",
+            "default": 0,
+            "min": 0,
+            "max": 1,
+            "description": "0 has ball bearings and opens all the way, 1 has rollers and opens most of the way"
+          },
+          {"name": "Hat shelf", "type": "integer", "default": 1, "min": 0, "max": 1, "description": "Above the clothes rod"},
+          {"name": "Towel hooks", "type": "integer", "default": 1, "min": 0, "max": 1, "description": "Inside the left door"},
+          {"name": "Wood colour", "type": "integer", "default": 0, "min": 0, "max": 2, "description": "0 light, 1 honey, 2 brown"},
+          {
+            "name": "Wear",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.35,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Knocks and rubbed edges"
+          },
+          {"name": "Shown", "type": "integer", "default": 1, "min": 0, "max": 1, "description": "0 hides all of it"}
+        ]
+      }
+    ],
+    "ready_made": [
+      {"file": "Dorm wardrobe - Hero.blend", "level": "Hero", "items": [{"name": "Dorm wardrobe", "size": [0.914, 0.632, 1.829]}]},
+      {"file": "Dorm wardrobe - Standard.blend", "level": "Standard", "items": [{"name": "Dorm wardrobe", "size": [0.914, 0.6319, 1.829]}]},
+      {
+        "file": "Dorm wardrobe open - Hero.blend",
+        "level": "Hero",
+        "items": [{"name": "Dorm wardrobe open", "size": [1.1051, 1.036, 1.829]}]
+      },
+      {
+        "file": "Dorm wardrobe - Background.blend",
+        "level": "Background",
+        "items": [{"name": "Dorm wardrobe", "size": [0.914, 0.6319, 1.829]}]
+      },
+      {
+        "file": "Dorm wardrobe one door - Hero.blend",
+        "level": "Hero",
+        "items": [{"name": "Dorm wardrobe one door", "size": [0.61, 0.632, 1.829]}]
+      },
+      {
+        "file": "Dorm wardrobe open - Standard.blend",
+        "level": "Standard",
+        "items": [{"name": "Dorm wardrobe open", "size": [1.1051, 1.0359, 1.829]}]
+      },
+      {
+        "file": "Dorm wardrobe no drawers - Hero.blend",
+        "level": "Hero",
+        "items": [{"name": "Dorm wardrobe no drawers", "size": [0.914, 0.6246, 1.829]}]
+      },
+      {
+        "file": "Dorm wardrobe open - Background.blend",
+        "level": "Background",
+        "items": [{"name": "Dorm wardrobe open", "size": [1.1055, 1.0366, 1.829]}]
+      },
+      {
+        "file": "Dorm wardrobe open front - Hero.blend",
+        "level": "Hero",
+        "items": [{"name": "Dorm wardrobe open front", "size": [0.914, 0.632, 1.829]}]
+      },
+      {
+        "file": "Dorm wardrobe one door - Standard.blend",
+        "level": "Standard",
+        "items": [{"name": "Dorm wardrobe one door", "size": [0.61, 0.6319, 1.829]}]
+      },
+      {
+        "file": "Dorm wardrobe no drawers - Standard.blend",
+        "level": "Standard",
+        "items": [{"name": "Dorm wardrobe no drawers", "size": [0.914, 0.6246, 1.829]}]
+      },
+      {
+        "file": "Dorm wardrobe one door - Background.blend",
+        "level": "Background",
+        "items": [{"name": "Dorm wardrobe one door", "size": [0.61, 0.6319, 1.829]}]
+      },
+      {
+        "file": "Dorm wardrobe open front - Standard.blend",
+        "level": "Standard",
+        "items": [{"name": "Dorm wardrobe open front", "size": [0.914, 0.6319, 1.829]}]
+      },
+      {
+        "file": "Dorm wardrobe no drawers - Background.blend",
+        "level": "Background",
+        "items": [{"name": "Dorm wardrobe no drawers", "size": [0.914, 0.6246, 1.829]}]
+      },
+      {
+        "file": "Dorm wardrobe open front - Background.blend",
+        "level": "Background",
+        "items": [{"name": "Dorm wardrobe open front", "size": [0.914, 0.6319, 1.829]}]
+      }
+    ]
   }
 }
