@@ -1,0 +1,47 @@
+{
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.2.0/asset.schema.json",
+  "schema": 1,
+  "name": "dorm-wardrobe",
+  "title": "Dorm wardrobe",
+  "description": "An adjustable university dorm wardrobe for Blender, in oak, with doors that fold right back, drawers that open, a hat shelf and a clothes rod.",
+  "version": "1.0.0",
+  "type": "assembly",
+  "license": "CC0-1.0",
+  "repository": "https://github.com/StoryUniverseStudio/dorm-wardrobe",
+  "tags": [
+    "2000s",
+    "bedroom",
+    "closet",
+    "college",
+    "dorm",
+    "furniture",
+    "modern",
+    "oak",
+    "wardrobe"
+  ],
+  "thumbnail": "images/thumbnail.jpg",
+  "blender": {
+    "tested": "5.3"
+  },
+  "dependencies": {
+    "open": {
+      "StoryUniverseStudio/powder-coat": "1.0.0",
+      "StoryUniverseStudio/wood-oak-varnished": "1.0.0",
+      "StoryUniverseStudio/zinc-plated-steel": "1.0.0"
+    },
+    "build": {
+      "StoryUniverseStudio/ball-slide": "1.0.0",
+      "StoryUniverseStudio/cabinet-hinge": "1.0.0",
+      "StoryUniverseStudio/drawer": "1.1.0",
+      "StoryUniverseStudio/drawer-slide": "1.0.0",
+      "StoryUniverseStudio/magnetic-catch": "1.0.0",
+      "StoryUniverseStudio/metal-bar": "1.0.2",
+      "StoryUniverseStudio/metal-fastener": "1.0.3",
+      "StoryUniverseStudio/powder-coat": "1.0.0",
+      "StoryUniverseStudio/sawn-board": "1.0.0",
+      "StoryUniverseStudio/turned-part": "1.0.0",
+      "StoryUniverseStudio/wood-oak-varnished": "1.0.0",
+      "StoryUniverseStudio/zinc-plated-steel": "1.0.0"
+    }
+  }
+}

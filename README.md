@@ -1,0 +1,116 @@
+# Dorm wardrobe
+
+An adjustable university dorm wardrobe for Blender, in oak, with doors that fold right back, drawers that open, a hat shelf and a clothes rod.
+
+![An oak dorm wardrobe with both doors and the top drawer open](images/preview.jpg)
+
+- **The doors open** on wrap-around hinges, and fold back against the sides
+- **Every drawer opens** on its own metal slides, with dovetailed corners inside
+- **Adjustable:** size, two doors, one or none, up to three drawers, handles and wood colour
+- **Fitted inside:** a hat shelf, a clothes rod, towel hooks and magnetic catches
+- **Every piece is separate:** doors, hinges, drawers, slides, shelf, rod, hooks, handles, sides, rails, back and feet
+- **Three detail levels:** for 4K close-ups, normal shots and backgrounds
+- **CC0:** free for anything, with no credit needed
+
+## Quick start
+
+The materials come from other repositories, so those folders have to sit beside this one. This gets everything, at the right versions:
+
+```
+git clone https://github.com/StoryUniverseStudio/asset-format
+git clone https://github.com/StoryUniverseStudio/dorm-wardrobe
+python3 asset-format/asset_tool.py fetch dorm-wardrobe
+```
+
+Then append the collection with the wardrobe's name from the file you need. Each wardrobe has Hero, Standard and Background files, such as `Dorm wardrobe open - Standard.blend`.
+
+| Wardrobe | What's different | Faces: Hero, Standard, Background |
+|---|---|---|
+| Dorm wardrobe | Two doors over two drawers, closed | 1,089,000, 95,000, 2,300 |
+| Dorm wardrobe open | One door folded back, one part-way, and a drawer out | 1,089,000, 95,000, 2,300 |
+| Dorm wardrobe one door | 61 cm (24 in) wide, one drawer with grooves | 666,000, 54,000, 1,500 |
+| Dorm wardrobe no drawers | Brown oak, wooden knobs | 718,000, 45,000, 1,300 |
+| Dorm wardrobe open front | No doors, honey oak, wire pulls | 931,000, 80,000, 1,800 |
+
+Apart from the narrow one, they're 91 cm wide. All are 61 cm deep and 183 cm high (36 × 24 × 72 in), with ball-bearing slides. Move or turn one with its **Dorm wardrobe** empty, which is at floor level. Made and tested in Blender 5.3. Older versions haven't been tested.
+
+![The one-door, no-drawer and open-front wardrobes](images/kinds.jpg)
+
+![The standard wardrobe, closed](images/closed.jpg)
+
+## Changing it
+
+Open `Dorm wardrobe.blend`, select the **Dorm wardrobe** empty and change its custom properties:
+
+| Setting | What it does | Range |
+|---|---|---|
+| Width, Depth, Height | The size | 0.50 to 1.22 m, 0.50 to 0.75 m, 1.50 to 2.20 m |
+| Doors | One is hinged on the left. 0 is an open front | 0 to 2 |
+| Left door open, Right door open | How far each one is open | 0 to 270° |
+| Door handles | 0 wire pulls, 1 wooden knobs | 0 or 1 |
+| Drawers | Under the doors | 0 to 3 |
+| Drawer 1 open to Drawer 3 open | How far each one is out, counted from the top | 0 to 0.70 m |
+| Drawer fronts | 0 sloped top edge, 1 grooves, 2 scoops, 3 wire pulls, 4 wooden knobs | 0 to 4 |
+| Slides | 0 has ball bearings, 1 has rollers | 0 or 1 |
+| Hat shelf | Above the clothes rod | 0 or 1 |
+| Towel hooks | Inside the left door | 0 or 1 |
+| Wood colour | Light, honey or brown | 0 to 2 |
+| Wear | Knocks and rubbed edges | 0 to 1 |
+
+- **Doors stop a few degrees before 270°,** when the handle touches the side.
+- **Drawers stop** before they'd come off. With rollers, that's about 9 cm sooner.
+
+![The shelf, rod, hooks and hinges](images/inside.jpg)
+
+![A door folded back on its wrap-around hinge](images/close-up.jpg)
+
+## Where the design comes from
+
+It's a common type of American university wardrobe. The size and the way it's built follow published university furniture lists and standards. The fittings and other small details are estimates, and it isn't a copy of any maker's wardrobe.
+
+## What it's made from
+
+| Part | Repository |
+|---|---|
+| Hinges | [Cabinet hinge](https://github.com/StoryUniverseStudio/cabinet-hinge) |
+| Door catches | [Magnetic catch](https://github.com/StoryUniverseStudio/magnetic-catch) |
+| Drawers | [Drawer](https://github.com/StoryUniverseStudio/drawer) |
+| Slides | [Ball slide](https://github.com/StoryUniverseStudio/ball-slide) and [Drawer slide](https://github.com/StoryUniverseStudio/drawer-slide) |
+| Doors, top, sides, shelf, floor, rails and back | [Sawn board](https://github.com/StoryUniverseStudio/sawn-board) |
+| Clothes rod, towel hooks and wire pulls | [Metal bar](https://github.com/StoryUniverseStudio/metal-bar) |
+| Knobs | [Turned part](https://github.com/StoryUniverseStudio/turned-part) |
+| Feet, rod holders and hook plates | [Metal fastener](https://github.com/StoryUniverseStudio/metal-fastener) |
+| Wood | [Varnished oak](https://github.com/StoryUniverseStudio/wood-oak-varnished) |
+| Metal of the hinges, rod, hooks and ball-bearing slides | [Zinc-plated steel](https://github.com/StoryUniverseStudio/zinc-plated-steel) |
+| Coating on the roller slides, pulls and catches, and the plastic parts | [Powder coat](https://github.com/StoryUniverseStudio/powder-coat) |
+
+## Rebuilding it
+
+`python3 asset-format/asset_tool.py fetch dorm-wardrobe --build` gets everything needed. Then, from this folder, run:
+
+```
+blender -b --factory-startup --python-exit-code 1 -P source/build.py
+```
+
+Notes for AI agents are in [AGENTS.md](AGENTS.md). The version and other details are in [asset.json](asset.json), in a [format](https://github.com/StoryUniverseStudio/asset-format) that programs can read.
+
+## Textures
+
+None. Nothing here uses any image files.
+
+[Dorm dresser](https://github.com/StoryUniverseStudio/dorm-dresser), [Dorm desk](https://github.com/StoryUniverseStudio/dorm-desk) and [Dorm chair](https://github.com/StoryUniverseStudio/dorm-chair) are made to go with it.
+
+## Made with AI assistance
+
+This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https://www.anthropic.com/) (model ID `claude-opus-5-6`) in [Claude Code](https://claude.com/claude-code).
+
+- **What the AI did:** wrote the Blender Python scripts that generate the models and materials, rendered the previews and wrote this readme.
+- **What a person did:** directed the work, set the quality target and reviewed the results.
+
+## Licence
+
+[CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/). You can copy, change and use this for anything, including commercial work, without asking or giving credit. The full text is in [LICENSE](LICENSE).
+
+## Versions
+
+- **1.0.0:** first version
