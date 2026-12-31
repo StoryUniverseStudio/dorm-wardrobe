@@ -122,6 +122,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **2.1.1:** its file list names the newest version of every part, and its recipe passes the new check on moving parts. It looks and works the same as before
 - **2.1.0:** the recipe says where each part comes from. The tooltip of a setting with a fixed set of choices now lists them. Ready-made versions built from it record how far each moving part can go. It looks and works the same as before
 - **2.0.0:** now built from a recipe, `Dorm wardrobe.json`, instead of its own scripts. The ready-made files are no longer stored here, because the recipe can build them. The adjustable wardrobe looks and works the same. The old files and scripts are in version 1.1.0
 - **1.1.0:** links to its parts instead of holding copies, so it needs their folders beside it too. Settings can now be changed where it is linked into another file. New **Shown** setting, which hides everything. It looks the same as before
